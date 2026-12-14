@@ -21,7 +21,7 @@ export const projects = [
     title: 'Aplikasi Catatan',
     desc: 'Catatan harian dengan penyimpanan lokal dan mode gelap.',
     tags: ['React', 'LocalStorage'],
-    link: '#'
+    link: 'https://anotepad.com/'
   },
   {
     title: 'Dashboard Cuaca',
