@@ -1,7 +1,7 @@
 export const profile = {
-  name: 'Faishal Akbar',
+  name: 'Faishal akbar',
   role: 'Frontend Developer',
-  tagline: 'Saya membangun antarmuka web yang cepat, rapi, dan menyenangkan dipakai.',
+  tagline: 'Saya membuat dan mengembangkan web yang cepat, rapi, dan menyenangkan dipakai.',
   about:
     'Halo! Saya developer yang suka bereksperimen dengan UI interaktif, animasi, dan pengalaman pengguna. Saya senang belajar teknologi baru dan membangun produk yang bermanfaat.',
   skills: ['React', 'JavaScript', 'Vite', 'CSS', 'Git', 'Figma', 'Node.js'],
