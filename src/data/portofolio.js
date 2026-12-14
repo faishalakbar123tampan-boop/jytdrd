@@ -5,7 +5,7 @@ export const profile = {
   about:
     'Halo! Saya developer yang suka bereksperimen dengan UI interaktif, animasi, dan pengalaman pengguna. Saya senang belajar teknologi baru dan membangun produk yang bermanfaat.',
   skills: ['React', 'JavaScript', 'Vite', 'CSS', 'Git', 'Figma', 'Node.js'],
-  email: 'email@contoh.com',
+  email: 'faishalakbar123tampan@gmail.com',
   github: 'https://github.com/username',
   linkedin: 'https://linkedin.com/in/username'
 };
