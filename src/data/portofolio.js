@@ -15,7 +15,7 @@ export const projects = [
     title: 'Toko Online',
     desc: 'Aplikasi e-commerce dengan keranjang belanja dan checkout.',
     tags: ['React', 'REST API'],
-    link: '#'
+    link: 'https://shopee.co.id/'
   },
   {
     title: 'Aplikasi Catatan',
@@ -27,6 +27,6 @@ export const projects = [
     title: 'Dashboard Cuaca',
     desc: 'Dashboard prakiraan cuaca dengan grafik interaktif.',
     tags: ['JavaScript', 'Chart'],
-    link: '#'
+    link: 'https://www.bmkg.go.id/cuaca/prakiraan-cuaca'
   }
 ];
