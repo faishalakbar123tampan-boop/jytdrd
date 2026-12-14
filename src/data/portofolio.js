@@ -7,7 +7,7 @@ export const profile = {
   skills: ['React', 'JavaScript', 'Vite', 'CSS', 'Git', 'Figma', 'Node.js'],
   email: 'faishalakbar123tampan@gmail.com',
   github: 'https://github.com/faishalakbar123tampan-boop',
-  instagram: 'https://www.instagram.com/fains_ajah/'
+  intagram: 'https://www.instagram.com/fains_ajah'
 };
 
 export const projects = [
